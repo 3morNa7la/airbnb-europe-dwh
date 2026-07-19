@@ -1,0 +1,5 @@
+data/bronze/*
+data/silver/*
+data/gold/*.db
+*.pyc
+__pycache__/
